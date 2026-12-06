@@ -1,0 +1,6 @@
+{
+  "name": "BlockKray 3D Sandbox",
+  "description": "3D open-world Roblox-style sandbox game with robotic arm cannon, dual turrets, building & destruction, VAZ-2109 & SMZ S-3D vehicles with trailers, NPCs, and 5 zombie types, optimized for Android touchscreens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
